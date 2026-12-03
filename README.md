@@ -13,9 +13,8 @@
 ## 🚀 Tentang Saya
 
 - Owner **Mirai Pedia** (SMM Panel) — [mirai-pedia.com](https://mirai-pedia.com) & [rafie.id](https://rafie.id)
-- Bikin tools open-source kecil, 2 repo per hari
-- Aplikasi Android: **Mirai Forwarder** & **Mirai Pedia WebView App**
-- Lagi belajar Kotlin & UI/UX design
+- Bikin web & aplikasi Android buat Mirai Pedia
+- Stack: PHP (Laravel), JavaScript, Android
 
 ## 🧰 Bahasa & Tools
 
