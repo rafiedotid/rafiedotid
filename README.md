@@ -32,14 +32,6 @@
   <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
 </p>
 
-## 📦 Proyek Pilihan
-
-| Proyek | Deskripsi | Live Demo |
-|---|---|---|
-| [terbilang-rupiah](https://github.com/rafiedotid/terbilang-rupiah) | Ubah angka jadi kata Bahasa Indonesia, gaya kwitansi | [rafiedotid.github.io/terbilang-rupiah](https://rafiedotid.github.io/terbilang-rupiah/) |
-| [wa-link-generator](https://github.com/rafiedotid/wa-link-generator) | Buat link wa.me + pesan otomatis, gaya layar chat | [rafiedotid.github.io/wa-link-generator](https://rafiedotid.github.io/wa-link-generator/) |
-| [mirai-forwarder](https://github.com/rafiedotid/mirai-forwarder) | Android notification forwarder (private) | — |
-
 ## 📊 Statistik
 
 ![GitHub followers](https://img.shields.io/github/followers/rafiedotid?style=flat)
