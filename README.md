@@ -2,7 +2,7 @@
 
 # 👋 Halo, saya Rafie Achmad Fahrezi
 
-**Owner Mirai Pedia** · Top Up Game & Layanan Digital · Indonesia
+**Owner Mirai Pedia** · SMM Panel · Indonesia
 
 ![Profile views](https://komarev.com/ghpvc/?username=rafiedotid&label=Profile%20views&color=0e75b6&style=flat)
 
@@ -12,11 +12,10 @@
 
 ## 🚀 Tentang Saya
 
-- 🔭 Lagi bangun **Mirai Pedia** — [mirai-pedia.com](https://mirai-pedia.com) & [rafie.id](https://rafie.id)
-- 🛠️ Lagi rajin bikin **open-source tools** kecil yang berguna, 2 repo per hari — masing-masing punya live demo
-- 📱 Bikin aplikasi Android: **Mirai Forwarder** (notification forwarder) & **Mirai Pedia WebView App**
-- 🌱 Lagi belajar: **Android (Kotlin)** & **UI/UX design**
-- 💬 Tanya-tanya soal top up game, Laravel, atau Android — silakan
+- Owner **Mirai Pedia** (SMM Panel) — [mirai-pedia.com](https://mirai-pedia.com) & [rafie.id](https://rafie.id)
+- Bikin tools open-source kecil, 2 repo per hari
+- Aplikasi Android: **Mirai Forwarder** & **Mirai Pedia WebView App**
+- Lagi belajar Kotlin & UI/UX design
 
 ## 🧰 Bahasa & Tools
 
