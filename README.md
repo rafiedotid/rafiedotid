@@ -13,7 +13,6 @@
 ## 🚀 Tentang Saya
 
 - Owner **Mirai Pedia** (SMM Panel) — [mirai-pedia.com](https://mirai-pedia.com) & [rafie.id](https://rafie.id)
-- Suka ngoprek Android & web
 - Stack: PHP (Laravel), JavaScript, Android
 
 ## 🧰 Bahasa & Tools
