@@ -56,7 +56,7 @@
 ## 📫 Hubungi Saya
 
 <p align="left">
-  <a href="https://instagram.com/rafiedotid" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rafiedotid" height="30" width="40" /></a>
+  <a href="https://instagram.com/rafiedotid_" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rafiedotid_" height="30" width="40" /></a>
   <a href="https://mirai-pedia.com" target="_blank">🌐 mirai-pedia.com</a> ·
   <a href="https://rafie.id" target="_blank">🌐 rafie.id</a>
 </p>
