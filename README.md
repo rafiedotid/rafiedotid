@@ -43,15 +43,8 @@
 
 ## 📊 Statistik
 
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rafiedotid&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
-</p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rafiedotid&show_icons=true&locale=en" alt="GitHub Stats" /></p>
-
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rafiedotid" alt="Trophies" /></a>
-</p>
+![GitHub followers](https://img.shields.io/github/followers/rafiedotid?style=flat)
+![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Frafiedotid&query=%24.public_repos&label=repos&style=flat)
 
 ## 📫 Hubungi Saya
 
